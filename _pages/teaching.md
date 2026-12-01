@@ -16,10 +16,18 @@ title: "Teaching"
 | Aug–Dec 2026 | [Game Theory](https://sites.google.com/ai.iith.ac.in/ai5040gtmd/home) | [Dr. Gogulapati Sreedurga](https://gsreedurga.wixsite.com/mysite) and  [Dr. Ganesh Ghalme ](https://sites.google.com/view/ganeshghalme/home) |
 
 ---
-## Notes 
-These notes were prepared to help me organize the content I taught in the Probability and Stochastic Processes course. I am the sole author, and while I have made every effort to ensure accuracy, the notes may still contain errors. If you notice any mistakes—logical, conceptual, or otherwise—please feel free to email me. I will review your feedback and update the notes accordingly.
+## Teaching Notes
 
-- [Tutorial 1: Functions, Cardinality and Countability](https://drive.google.com/file/d/14rxvUuAeJjB99DxZRF0C-_xJmF9ol9DH/view?usp=sharing)
+The following notes were prepared as part of my teaching assistant duties. While every effort has been made to ensure their accuracy, they may still contain errors. If you notice any mistakes, whether logical, conceptual, or typographical, please let me know by email. I will review your feedback and update the notes accordingly.
+
+**Game Theory** — Teaching Assistant (Aug–Dec 2026)
+
+- [Exam 2: Questions](https://drive.google.com/file/d/1CkVAgFQxw9Y4UXY_t206PMVw74uMS2Yh/view?usp=sharing)
+- [Exam 2: Solution Sketch](https://drive.google.com/file/d/1eRJHsTloq8OwuFares16dcB7Pw6MI3uH/view?usp=sharing)
+
+**Probability and Stochastic Processes** (Aug–Dec 2024)
+
+- [Tutorial 1: Functions, Cardinality, and Countability](https://drive.google.com/file/d/14rxvUuAeJjB99DxZRF0C-_xJmF9ol9DH/view?usp=sharing)
 - [Tutorial 2: Transformation of Random Variables](https://drive.google.com/file/d/1HPHZ6dVaKUSYaXTDD54VvwcFjH5loSYL/view?usp=sharing)
 
 ---
